@@ -1,0 +1,2 @@
+# Placeholder for profile image
+# Replace this with the actual image file (profile.jpg or profile.png)
